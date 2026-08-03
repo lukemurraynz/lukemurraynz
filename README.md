@@ -13,9 +13,8 @@ Building Azure, AI and Microsoft Fabric solutions that solve real-world problems
 [![Newsletter](https://img.shields.io/badge/Newsletter-Azure%20Feeds-orange?style=for-the-badge)](https://newsletter.azurefeeds.com/join)
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCUG3TKDTAZz4UXshGrjBBoQ)
 
-![GitHub followers](https://img.shields.io/github/followers/lukemurraynz?style=social)
-![GitHub stars](https://img.shields.io/github/stars/lukemurraynz?style=social)
-![Profile Views](https://komarev.com/ghpvc/?username=lukemurraynz&color=brightgreen)
+ 
+[![lukemurraynz GitHub stats](https://github-stats-extended.vercel.app/api?username=lukemurraynz)](https://github.com/stats-organization/github-stats-extended)
 
 </div>
 
