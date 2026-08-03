@@ -16,6 +16,8 @@ Building Azure, AI and Microsoft Fabric solutions that solve real-world problems
  
 [![lukemurraynz GitHub stats](https://github-stats-extended.vercel.app/api?username=lukemurraynz)](https://github.com/stats-organization/github-stats-extended)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=lukemurraynz&layout=compact&langs_count=4)](https://github-stats-extended.vercel.app/api/top-langs?username=lukemurraynz&layout=compact&langs_count=4)
+
 </div>
 
 ---
