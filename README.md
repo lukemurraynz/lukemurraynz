@@ -4,7 +4,9 @@
 
 # Luke Murray
 
-### Microsoft Azure MVP • Microsoft Learn Expert
+### Cloud Solutions Engineer – AI & Apps at Microsoft
+
+Former Microsoft Azure MVP • Microsoft Learn Expert
 
 Building Azure, AI and Microsoft Fabric solutions that solve real-world problems.
 
@@ -24,9 +26,9 @@ Building Azure, AI and Microsoft Fabric solutions that solve real-world problems
 
 # 👋 G'day!
 
-I'm Luke, a Microsoft Azure MVP from New Zealand who enjoys building modern cloud platforms, AI solutions and developer tooling.
+I'm Luke, a Cloud Solutions Engineer (AI & Apps) at Microsoft, based in Hamilton, New Zealand. I enjoy building modern cloud platforms, AI solutions and developer tooling, and have 20+ years of experience in IT.
 
-My work focuses on designing secure, production-ready architectures that help organisations adopt Azure, Microsoft Fabric and AI with confidence.
+I work with customers and partners to modernise applications, adopt AI and agentic technologies, and build secure, scalable platforms on Azure.
 
 Outside of work you'll usually find me contributing to open source, speaking at community events, writing technical content or experimenting with the latest Microsoft technologies.
 
@@ -34,11 +36,12 @@ Outside of work you'll usually find me contributing to open source, speaking at 
 
 # 🚀 Current Focus
 
-- 🤖 Microsoft Foundry & Agent Framework
+- 🤖 Agentic AI with Microsoft Foundry & Agent Framework
+- 🔄 Application Modernisation
 - ☁️ Azure Architecture & Landing Zones
 - 📊 Microsoft Fabric & Data Platforms
 - ⚙️ Platform Engineering
-- 🚢 AKS & Cloud Native Applications
+- 🚢 AKS, Container Apps & Cloud Native Applications
 - 🏗️ Infrastructure as Code
 - 🔐 Azure Security & Governance
 - 🤝 GitHub Copilot & AI Developer Productivity
@@ -90,8 +93,9 @@ I enjoy giving back to the Microsoft community through technical content and ope
 
 Highlights include:
 
-- 🏆 Microsoft Azure MVP
+- 🏆 Former Microsoft Azure MVP (six years)
 - 🎓 Microsoft Learn Expert
+- 🏅 Microsoft Pro Badge: GitHub Copilot (Proficient)
 - 🎤 Conference speaker
 - 👥 Azure community organiser
 - 📝 Technical blogger
